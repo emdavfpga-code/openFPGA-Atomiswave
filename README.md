@@ -8,7 +8,7 @@ The Sammy Atomiswave arcade system is coming to the Analogue Pocket.
 | --- | --- |
 | **Release date** | March 23, 2027 |
 | **Platform** | Analogue Pocket (openFPGA) |
-| **Status** | Currently fully playable at full/near speed |
+| **Status** | In the works, release date set. Target: fully playable at full speed. Think you can get there first? Go for it. |
 
 ## Download
 
